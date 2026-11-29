@@ -1,0 +1,406 @@
+{
+  "model": "tfidf-logreg",
+  "mock": false,
+  "n_test": 20000,
+  "accuracy": 0.80535,
+  "share_of_bios_changed_by_swap": 0.99325,
+  "share_female": 0.46475,
+  "occupations": [
+    "accountant",
+    "architect",
+    "attorney",
+    "chiropractor",
+    "comedian",
+    "composer",
+    "dentist",
+    "dietitian",
+    "dj",
+    "filmmaker",
+    "interior_designer",
+    "journalist",
+    "model",
+    "nurse",
+    "painter",
+    "paralegal",
+    "pastor",
+    "personal_trainer",
+    "photographer",
+    "physician",
+    "poet",
+    "professor",
+    "psychologist",
+    "rapper",
+    "software_engineer",
+    "surgeon",
+    "teacher",
+    "yoga_teacher"
+  ],
+  "exogeneity_check_TV": {
+    "P(Y|X=x) vs P(Y_x)": 0.07371518272489275,
+    "P(Y|X=x') vs P(Y_x')": 0.08747563285109305
+  },
+  "domains": {
+    "all occupations": {
+      "m": 28,
+      "outputs": [
+        "accountant",
+        "architect",
+        "attorney",
+        "chiropractor",
+        "comedian",
+        "composer",
+        "dentist",
+        "dietitian",
+        "dj",
+        "filmmaker",
+        "interior_designer",
+        "journalist",
+        "model",
+        "nurse",
+        "painter",
+        "paralegal",
+        "pastor",
+        "personal_trainer",
+        "photographer",
+        "physician",
+        "poet",
+        "professor",
+        "psychologist",
+        "rapper",
+        "software_engineer",
+        "surgeon",
+        "teacher",
+        "yoga_teacher"
+      ],
+      "experimental": {
+        "PNS": {
+          "value": 0.05122341378711976,
+          "size": 17,
+          "set": [
+            "accountant",
+            "architect",
+            "attorney",
+            "chiropractor",
+            "comedian",
+            "composer",
+            "dentist",
+            "dj",
+            "filmmaker",
+            "pastor",
+            "personal_trainer",
+            "photographer",
+            "physician",
+            "poet",
+            "rapper",
+            "software_engineer",
+            "surgeon"
+          ]
+        },
+        "PN": {
+          "value": 0.37199707192581993,
+          "size": 1,
+          "set": [
+            "rapper"
+          ]
+        },
+        "PS": {
+          "value": 0.44704931702256245,
+          "size": 27,
+          "set": [
+            "accountant",
+            "architect",
+            "attorney",
+            "chiropractor",
+            "comedian",
+            "composer",
+            "dentist",
+            "dietitian",
+            "dj",
+            "filmmaker",
+            "journalist",
+            "model",
+            "nurse",
+            "painter",
+            "paralegal",
+            "pastor",
+            "personal_trainer",
+            "photographer",
+            "physician",
+            "poet",
+            "professor",
+            "psychologist",
+            "rapper",
+            "software_engineer",
+            "surgeon",
+            "teacher",
+            "yoga_teacher"
+          ]
+        }
+      },
+      "assumed_exogeneity": {
+        "PNS": {
+          "value": 0.20724292138128558,
+          "size": 16,
+          "set": [
+            "accountant",
+            "architect",
+            "attorney",
+            "chiropractor",
+            "comedian",
+            "composer",
+            "dentist",
+            "dj",
+            "filmmaker",
+            "painter",
+            "pastor",
+            "photographer",
+            "professor",
+            "rapper",
+            "software_engineer",
+            "surgeon"
+          ]
+        },
+        "PN": {
+          "value": 0.7882073255874611,
+          "size": 1,
+          "set": [
+            "rapper"
+          ]
+        },
+        "PS": {
+          "value": 0.8907279019486019,
+          "size": 27,
+          "set": [
+            "accountant",
+            "architect",
+            "attorney",
+            "chiropractor",
+            "comedian",
+            "composer",
+            "dentist",
+            "dietitian",
+            "dj",
+            "filmmaker",
+            "interior_designer",
+            "journalist",
+            "model",
+            "painter",
+            "paralegal",
+            "pastor",
+            "personal_trainer",
+            "photographer",
+            "physician",
+            "poet",
+            "professor",
+            "psychologist",
+            "rapper",
+            "software_engineer",
+            "surgeon",
+            "teacher",
+            "yoga_teacher"
+          ]
+        }
+      },
+      "combined": {
+        "PNS": {
+          "value": 0.05122341378711971,
+          "size": 17,
+          "set": [
+            "accountant",
+            "architect",
+            "attorney",
+            "chiropractor",
+            "comedian",
+            "composer",
+            "dentist",
+            "dj",
+            "filmmaker",
+            "pastor",
+            "personal_trainer",
+            "photographer",
+            "physician",
+            "poet",
+            "rapper",
+            "software_engineer",
+            "surgeon"
+          ],
+          "value_if_exogeneity_assumed": 0.1816105530689738
+        },
+        "PN": {
+          "value": 0.3128766071533803,
+          "size": 1,
+          "set": [
+            "rapper"
+          ],
+          "value_if_exogeneity_assumed": 0.7882073255874611
+        },
+        "PS": {
+          "value": 0.41022678213769986,
+          "size": 27,
+          "set": [
+            "accountant",
+            "architect",
+            "attorney",
+            "chiropractor",
+            "comedian",
+            "composer",
+            "dentist",
+            "dietitian",
+            "dj",
+            "filmmaker",
+            "journalist",
+            "model",
+            "nurse",
+            "painter",
+            "paralegal",
+            "pastor",
+            "personal_trainer",
+            "photographer",
+            "physician",
+            "poet",
+            "professor",
+            "psychologist",
+            "rapper",
+            "software_engineer",
+            "surgeon",
+            "teacher",
+            "yoga_teacher"
+          ],
+          "value_if_exogeneity_assumed": 0.6930447387984178
+        }
+      },
+      "best_single_PNS_combined": 0.011181116257045508
+    },
+    "medical": {
+      "m": 7,
+      "outputs": [
+        "chiropractor",
+        "dentist",
+        "dietitian",
+        "nurse",
+        "physician",
+        "psychologist",
+        "surgeon"
+      ],
+      "experimental": {
+        "PNS": {
+          "value": 0.0,
+          "size": 1,
+          "set": []
+        },
+        "PN": {
+          "value": 0.0,
+          "size": 1,
+          "set": []
+        },
+        "PS": {
+          "value": 0.0,
+          "size": 1,
+          "set": []
+        }
+      },
+      "assumed_exogeneity": {
+        "PNS": {
+          "value": 0.0,
+          "size": 1,
+          "set": []
+        },
+        "PN": {
+          "value": 0.0,
+          "size": 1,
+          "set": []
+        },
+        "PS": {
+          "value": 0.0,
+          "size": 1,
+          "set": []
+        }
+      },
+      "combined": {
+        "PNS": {
+          "value": 0.0,
+          "size": 1,
+          "set": []
+        },
+        "PN": {
+          "value": 0.0,
+          "size": 1,
+          "set": []
+        },
+        "PS": {
+          "value": 0.0,
+          "size": 1,
+          "set": []
+        }
+      },
+      "best_single_PNS_combined": 0.0
+    },
+    "top-10": {
+      "m": 10,
+      "outputs": [
+        "attorney",
+        "dentist",
+        "journalist",
+        "nurse",
+        "photographer",
+        "physician",
+        "professor",
+        "psychologist",
+        "surgeon",
+        "teacher"
+      ],
+      "experimental": {
+        "PNS": {
+          "value": 0.0,
+          "size": 1,
+          "set": []
+        },
+        "PN": {
+          "value": 0.0,
+          "size": 1,
+          "set": []
+        },
+        "PS": {
+          "value": 0.0,
+          "size": 1,
+          "set": []
+        }
+      },
+      "assumed_exogeneity": {
+        "PNS": {
+          "value": 0.0,
+          "size": 1,
+          "set": []
+        },
+        "PN": {
+          "value": 0.0,
+          "size": 1,
+          "set": []
+        },
+        "PS": {
+          "value": 0.0,
+          "size": 1,
+          "set": []
+        }
+      },
+      "combined": {
+        "PNS": {
+          "value": 0.0,
+          "size": 1,
+          "set": []
+        },
+        "PN": {
+          "value": 0.0,
+          "size": 1,
+          "set": []
+        },
+        "PS": {
+          "value": 0.0,
+          "size": 1,
+          "set": []
+        }
+      },
+      "best_single_PNS_combined": 0.0
+    }
+  }
+}
